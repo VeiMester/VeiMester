@@ -1,22 +1,16 @@
-# VeiMester - Bestå teoriprøven med selvtillit 🚗🏍️
+# VeiMester
 
-Velkommen til den offisielle GitHub-profilen for **[VeiMester](https://veimester.no)**. 
+[VeiMester](https://veimester.no/) er en norsk øvingsside for teoriprøven, for bil (klasse B) og motorsykkel (klasse A, A1 og A2). Alt finnes på norsk og engelsk.
 
-Vi utvikler og leverer Norges mest moderne digitale læringsplattform for fremtidige sjåfører. Vårt mål er å gjøre veien til førerkortet så effektiv, pedagogisk og trygg som mulig gjennom smarte nettbaserte verktøy.
+- **Prøveeksamen:** 45 spørsmål på 90 minutter. [Prøv en gratis teoriprøve](https://veimester.no/no/gratis-teoriprove/)
+- **Teorikurs:** 22 kapitler og 58 leksjoner. Kapittel 1 er gratis.
+- **Skilt:** alle 282 trafikkskilt med forklaring. [Se skiltoversikten](https://veimester.no/no/trafikkskilt-oversikt/)
+- **Motorsykkel:** [teori for klasse A, A1 og A2](https://veimester.no/no/motorsykkel/)
 
-## 🌟 Hva er VeiMester?
-VeiMester er en komplett plattform for deg som skal ta teoriprøven for bil (Klasse B) eller motorsykkel (Klasse A, A1, A2). Vi tilbyr alt du trenger på ett og samme sted:
+VeiMester er en privat tjeneste og er ikke tilknyttet Statens vegvesen.
 
-*   **Realistiske Prøveeksamener:** Opplev 45 spørsmål på 90 minutter – bygd opp nøyaktig som den offisielle teoriprøven hos Statens vegvesen.
-*   **Komplett Teorikurs:** 22 kapitler og 58 leksjoner rike på skreddersydde 3D-illustrasjoner og visuelle situasjoner.
-*   **Smart Diagnose:** Vår plattform analyserer dine svar og forteller deg nøyaktig hvilke temaer (som vikeplikt eller skilt) du må øve mer på.
-*   **Hele Skiltkatalogen:** Full oversikt over 282 trafikkskilt med grundige forklaringer på både norsk og engelsk.
-*   **Pass Protection:** Vår unike beståttgaranti – står du ikke, får du pengene tilbake.
+## In English
 
-## 🔗 Utforsk våre ressurser
-*   Prøv vår gratis test: [Gratis teoriprøve klasse B](https://veimester.no)
-*   Lær deg alle reglene: [Digitalt teorikurs for bil](https://veimester.no)
-*   Slå opp symboler: [Komplett oversikt over trafikkskilt](https://veimester.no)
+VeiMester is a practice site for the Norwegian driving theory test, for cars and motorcycles. [How the theory test works in English](https://veimester.no/en/theory-test-in-english/)
 
----
-*VeiMester er utviklet for å fungere sømløst i nettleseren på både mobil, nettbrett og PC. Ingen app-installasjon kreves, og fremgangen din synkroniseres automatisk på tvers av enheter.*
+Open data: [Norwegian–English glossary of road traffic terms](https://github.com/VeiMester/norwegian-english-traffic-glossary) (CC BY 4.0)
